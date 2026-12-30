@@ -31,7 +31,7 @@ function Stripes() {
   ];
 
   return (
-    <div className="flex items-center mt-20 overflow-hidden">
+    <div className="flex items-center mt-10 sm:mt-16 lg:mt-20 overflow-hidden">
       {data.map((elem, index) => (
         <Stripe key={index} val={elem} />
       ))}

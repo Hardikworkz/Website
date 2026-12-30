@@ -81,9 +81,9 @@ function Work() {
         });
       
   return (
-    <div className="w-full mt-10">
-      <div className="relative max-w-screen-xl mx-auto text-center ">
-        <h1 className="text-[30vw] leading-none font-medium select-none text-white">
+    <div className="w-full mt-6 sm:mt-10">
+      <div className="relative content-shell text-center">
+        <h1 className="text-[25vw] leading-[0.82] sm:text-[30vw] font-medium select-none text-white">
           work
         </h1>
         <div className="absolute top-0 w-full h-full">
@@ -92,7 +92,7 @@ function Work() {
               elem.isActive && (
                 <img
                   key={index}
-                  className="absolute w-60 rounded-lg -translate-x-[50%] -translate-y-[50%]"
+                  className="absolute w-24 rounded-lg -translate-x-[50%] -translate-y-[50%] sm:w-36 md:w-48 lg:w-60"
                   style={{ top: elem.top, left: elem.left }}
                   src={elem.url}
                   alt="work_images"

@@ -15,6 +15,7 @@ function Products() {
         "With a continuous 3D animation, we showcase Arqitel approach and show how migration data translates into real estate.",
       live: true,
       case: false,
+      video: arqitel,
     },
     {
       title: "TTR",
@@ -22,6 +23,7 @@ function Products() {
         "With a continuous 3D animation, we showcase Arqitel approach and show how migration data translates into real estate.",
       live: true,
       case: false,
+      video: ttr,
     },
     {
       title: "YIR 2022",
@@ -29,6 +31,7 @@ function Products() {
         "With a continuous 3D animation, we showcase Arqitel approach and show how migration data translates into real estate.",
       live: true,
       case: false,
+      video: yir,
     },
     {
       title: "Yahoo!",
@@ -36,6 +39,7 @@ function Products() {
         "With a continuous 3D animation, we showcase Arqitel approach and show how migration data translates into real estate.",
       live: true,
       case: true,
+      video: yahoo,
     },
     {
       title: "Rainfall",
@@ -43,6 +47,7 @@ function Products() {
         "With a continuous 3D animation, we showcase Arqitel approach and show how migration data translates into real estate.",
       live: true,
       case: true,
+      video: rainfall,
     },
   ];
    
@@ -51,16 +56,16 @@ function Products() {
     setPos(val*23)
   }
   return (
-    <div className="mt-32 relative">
+    <div className="mt-16 sm:mt-24 lg:mt-32 relative">
       {products.map((val, index) => (
         <Product key={index} val={val} mover={mover} count={index} />
       ))}
-      <div className="absolute top-0 w-full h-full pointer-events-none">
+      <div className="absolute top-0 hidden md:block w-full h-full pointer-events-none">
         <motion.div
           initial={{ y: pos, x: "-50%" }}
           animate={{ y: pos + `rem` }}
           transition={{ ease: [0.76, 0, 0.24, 1], duration: 0.6 }}
-          className="window absolute w-[32rem] h-[23rem] left-[44%] rounded-3xl overflow-hidden"
+          className="window absolute w-[24rem] h-[17.25rem] left-[52%] rounded-3xl overflow-hidden lg:w-[32rem] lg:h-[23rem] lg:left-[44%]"
         >
           <motion.div
             animate={{ y: -pos + `rem` }}

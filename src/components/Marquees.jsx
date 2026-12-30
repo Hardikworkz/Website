@@ -28,7 +28,7 @@ function Marquees() {
     ],
   ];
   return (
-    <div className="py-20 mt-32 w-full relative overflow-hidden">
+    <div className="py-10 mt-16 sm:py-16 sm:mt-24 lg:py-20 lg:mt-32 w-full relative overflow-hidden">
       {images.map((item, index) => (
         <Marquee key={index} imagesurls={item}  direction={index===0 ? "left" : "right"} />
       ))}
